@@ -1,5 +1,5 @@
 {
-  "name": "@repo/ui",
+  "name": "@sunyfg/ui",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -13,7 +13,9 @@
     },
     "./styles.css": "./dist/index.css"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "rollup -c rollup.config.mjs",
     "clean": "rm -rf dist"
@@ -22,7 +24,7 @@
     "react": "^19.0.0"
   },
   "devDependencies": {
-    "@repo/typescript-config": "workspace:*",
+    "@sunyfg/tsconfig": "workspace:*",
     "@rollup/plugin-commonjs": "^28.0.0",
     "@types/react": "^19.0.0",
     "@rollup/plugin-node-resolve": "^15.3.0",

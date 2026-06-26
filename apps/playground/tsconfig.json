@@ -1,7 +1,9 @@
 {
-  "extends": "@repo/typescript-config/base.json",
+  "extends": "@sunyfg/tsconfig/base.json",
   "compilerOptions": {
     "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
     "outDir": "./dist",
     "rootDir": "./src"
   },

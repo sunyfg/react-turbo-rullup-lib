@@ -1,4 +1,4 @@
-# @repo/ui
+# @sunyfg/ui
 
 Shared React component library for the monorepo.
 
@@ -10,8 +10,8 @@ Shared React component library for the monorepo.
 ## Usage
 
 ```tsx
-import { Button, Card } from '@repo/ui';
-import '@repo/ui/styles.css';
+import { Button, Card } from '@sunyfg/ui';
+import '@sunyfg/ui/styles.css';
 
 function Example() {
   return (
@@ -25,5 +25,5 @@ function Example() {
 ## Build
 
 ```bash
-pnpm --filter @repo/ui build
+pnpm --filter @sunyfg/ui build
 ```
