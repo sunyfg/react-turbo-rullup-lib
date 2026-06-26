@@ -1,0 +1,66 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  line-height: 1;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Variants */
+.btn--primary {
+  background-color: #646cff;
+  color: #fff;
+  border-color: #646cff;
+}
+
+.btn--primary:hover:not(:disabled) {
+  background-color: #535bf2;
+  border-color: #535bf2;
+}
+
+.btn--secondary {
+  background-color: #6c757d;
+  color: #fff;
+  border-color: #6c757d;
+}
+
+.btn--secondary:hover:not(:disabled) {
+  background-color: #5c636a;
+  border-color: #5c636a;
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: #646cff;
+  border-color: #646cff;
+}
+
+.btn--outline:hover:not(:disabled) {
+  background-color: #646cff;
+  color: #fff;
+}
+
+/* Sizes */
+.btn--sm {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.btn--md {
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+.btn--lg {
+  padding: 14px 28px;
+  font-size: 18px;
+}
