@@ -1,0 +1,43 @@
+# 主题定制
+
+## CSS 变量
+
+组件库使用 CSS 变量驱动主题，支持全局和组件级别的定制。
+
+### 全局变量
+
+```css
+:root {
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-secondary: #6b7280;
+  --color-secondary-hover: #4b5563;
+  --color-outline: #d1d5db;
+  --color-outline-hover: #9ca3af;
+  --color-disabled: #e5e7eb;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+```
+
+### 自定义主题
+
+```css
+:root {
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --radius-md: 12px;
+}
+```
+
+## 暗色模式
+
+```css
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #8b5cf6;
+    --color-primary-hover: #7c3aed;
+  }
+}
+```

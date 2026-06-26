@@ -1,0 +1,29 @@
+# FAQ
+
+## 如何在 Vite 中使用？
+
+参考[安装说明](/installation)配置 Vite 插件，组件样式会自动注入。
+
+## 如何支持按需加载？
+
+ESM 输出天然支持 tree-shaking，只需按常规方式 import：
+
+```tsx
+import { Button } from '@sunyfg/ui';
+```
+
+## 为什么样式没有生效？
+
+确保在应用入口处导入样式文件：
+
+```tsx
+import '@sunyfg/ui/styles.css';
+```
+
+## 如何覆盖组件样式？
+
+使用 CSS 变量自定义主题，或传入 `className` 覆盖特定样式。
+
+## 如何开发调试？
+
+参考项目的 `apps/playground` 或 `apps/storybook`，它们都配置了源码级别的 HMR。

@@ -1,0 +1,31 @@
+# 迁移指南
+
+## 从 v0.0.x 迁移到 v0.1.0
+
+### 包名变更
+
+```bash
+# 旧
+npm install @repo/ui
+
+# 新
+pnpm add @sunyfg/ui
+```
+
+### CSS 引入路径
+
+```tsx
+// 旧
+import '@repo/ui/styles.css';
+
+// 新
+import '@sunyfg/ui/styles.css';
+```
+
+### TypeScript 类型
+
+类型导出路径一致，无需额外配置：
+
+```tsx
+import type { ButtonProps, CardProps } from '@sunyfg/ui';
+```

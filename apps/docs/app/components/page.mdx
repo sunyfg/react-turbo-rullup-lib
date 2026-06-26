@@ -1,0 +1,35 @@
+# 组件 API
+
+## Button
+
+按钮组件，支持多种变体和尺寸。
+
+| 属性 | 类型 | 默认值 | 说明 |
+|---|---|---|---|
+| variant | `'primary' \| 'secondary' \| 'outline'` | `'primary'` | 按钮变体 |
+| size | `'sm' \| 'md' \| 'lg'` | `'md'` | 按钮尺寸 |
+| disabled | `boolean` | `false` | 是否禁用 |
+| className | `string` | — | 自定义类名 |
+| children | `ReactNode` | — | 按钮内容 |
+
+```tsx
+<Button variant="primary" size="md">
+  点击
+</Button>
+```
+
+## Card
+
+卡片组件，用于展示内容区块。
+
+| 属性 | 类型 | 默认值 | 说明 |
+|---|---|---|---|
+| title | `string` | — | 卡片标题 |
+| className | `string` | — | 自定义类名 |
+| children | `ReactNode` | — | 卡片内容 |
+
+```tsx
+<Card title="示例卡片">
+  <p>卡片内容</p>
+</Card>
+```
