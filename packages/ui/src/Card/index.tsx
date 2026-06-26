@@ -3,7 +3,7 @@ import './style.css';
 
 export interface CardProps {
   title?: string;
-  children: React.ReactNode;
+  children?: React.ReactNode;
   className?: string;
 }
 
