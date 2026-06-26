@@ -1,6 +1,7 @@
 import { Layout, Navbar } from 'nextra-theme-docs';
 import { Head } from 'nextra/components';
 import { getPageMap } from 'nextra/page-map';
+import { Logo } from '../components/Logo';
 import 'nextra-theme-docs/style.css';
 
 export default async function RootLayout({ children }) {
@@ -13,7 +14,7 @@ export default async function RootLayout({ children }) {
       </Head>
       <body>
         <Layout
-          navbar={<Navbar />}
+          navbar={<Navbar logo={<Logo />} />}
           pageMap={pageMap}
           docsRepositoryBase="https://github.com/user/react-turbo-rollup-lib/tree/main/apps/docs"
           editLink="在 GitHub 上编辑此页"
