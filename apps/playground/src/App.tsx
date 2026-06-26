@@ -1,5 +1,4 @@
 import { Button, Card } from '@sunyfg/ui';
-import '@sunyfg/ui/styles.css';
 
 function App() {
   return (
