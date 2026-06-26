@@ -1,0 +1,34 @@
+# 发版流程
+
+## 版本规范
+
+遵循语义化版本（SemVer）：
+
+- `major`：破坏性变更
+- `minor`：新功能
+- `patch`：Bug 修复
+
+## 发版步骤
+
+```bash
+# 1. 更新版本号
+pnpm --filter @sunyfg/ui version <major|minor|patch>
+
+# 2. 构建
+pnpm turbo build --filter=@sunyfg/ui
+
+# 3. 发布
+pnpm --filter @sunyfg/ui publish
+
+# 4. 打 tag
+git tag v$(node -p "require('./packages/ui/package.json').version")
+git push --tags
+```
+
+## 发版前检查
+
+- [ ] 所有测试通过
+- [ ] Storybook 预览正常
+- [ ] 文档已更新
+- [ ] Changelog 已更新
+- [ ] 无 TypeScript 类型错误

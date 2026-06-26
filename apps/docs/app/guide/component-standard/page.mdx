@@ -1,0 +1,39 @@
+# 组件开发规范
+
+## 组件结构
+
+每个组件使用独立目录：
+
+```
+src/Button/
+├── index.tsx       # 组件实现
+├── style.css       # 组件样式
+└── index.ts        # 导出入口
+```
+
+## 组件命名
+
+| 类型 | 规范 | 示例 |
+|------|------|------|
+| 组件 | PascalCase | `Button`、`Card` |
+| 属性类型 | PascalCase + `Props` | `ButtonProps` |
+| 事件回调 | `on` + 动词 | `onClick`、`onChange` |
+
+## Props 定义
+
+```tsx
+export interface ButtonProps {
+  variant?: 'primary' | 'secondary' | 'outline';
+  size?: 'sm' | 'md' | 'lg';
+  disabled?: boolean;
+  children?: ReactNode;
+}
+```
+
+## 导出方式
+
+```tsx
+// src/Button/index.ts
+export { Button } from './index';
+export type { ButtonProps } from './index';
+```

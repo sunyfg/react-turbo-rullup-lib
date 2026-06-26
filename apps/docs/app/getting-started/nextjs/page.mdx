@@ -1,0 +1,49 @@
+# 在 Next.js 中使用
+
+## 安装
+
+```bash
+pnpm add @sunyfg/ui
+```
+
+## 配置
+
+确保 next.config 中 transpile 了组件库：
+
+```js
+// next.config.mjs
+const nextConfig = {
+  transpilePackages: ['@sunyfg/ui'],
+};
+
+export default nextConfig;
+```
+
+如果使用 Nextra，结合 `withNextra` 使用：
+
+```js
+// next.config.mjs
+import nextra from 'nextra';
+
+const withNextra = nextra({});
+
+export default withNextra({
+  transpilePackages: ['@sunyfg/ui'],
+});
+```
+
+## 使用组件
+
+```tsx
+// app/page.tsx
+import { Button, Card } from '@sunyfg/ui';
+import '@sunyfg/ui/styles.css';
+
+export default function Home() {
+  return (
+    <Card title="Hello Next.js">
+      <Button variant="primary">点击</Button>
+    </Card>
+  );
+}
+```

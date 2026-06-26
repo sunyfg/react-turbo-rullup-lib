@@ -1,0 +1,40 @@
+# 安装
+
+## 前置要求
+
+- Node.js 20+
+- pnpm 9+（推荐）或 npm / yarn
+
+## 安装
+
+```bash
+pnpm add @sunyfg/ui
+```
+
+## 引入组件
+
+```tsx
+import { Button, Card } from '@sunyfg/ui';
+import '@sunyfg/ui/styles.css';
+```
+
+### 按需引入
+
+组件支持 tree-shaking，按需引入时同样生效：
+
+```tsx
+import { Button } from '@sunyfg/ui';
+```
+
+## 配置 TypeScript
+
+确保 `tsconfig.json` 包含以下配置：
+
+```json
+{
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx"
+  }
+}
+```

@@ -1,0 +1,35 @@
+# 基础使用
+
+## Button 按钮
+
+```tsx
+<Button variant="primary">主要按钮</Button>
+<Button variant="secondary">次要按钮</Button>
+<Button variant="outline">线框按钮</Button>
+<Button size="sm">小按钮</Button>
+<Button size="lg">大按钮</Button>
+<Button disabled>禁用按钮</Button>
+```
+
+## Card 卡片
+
+```tsx
+<Card title="标题">
+  <p>卡片内容</p>
+</Card>
+```
+
+## 组合使用
+
+```tsx
+import { Button, Card } from '@sunyfg/ui';
+
+export default function Home() {
+  return (
+    <Card title="欢迎使用">
+      <p>这是使用 @sunyfg/ui 构建的示例页面。</p>
+      <Button variant="primary">开始使用</Button>
+    </Card>
+  );
+}
+```

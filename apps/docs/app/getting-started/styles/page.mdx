@@ -1,0 +1,34 @@
+# 引入样式
+
+## 全局样式导入
+
+在应用入口处导入样式文件：
+
+```tsx
+// src/main.tsx
+import '@sunyfg/ui/styles.css';
+```
+
+## 导入方式
+
+组件样式已内置在包中，只需在入口文件处导入一次。组件会在构建时自动 tree-shake，只打包用到的样式。
+
+| 框架 | 导入位置 |
+|------|----------|
+| Vite | `src/main.tsx` |
+| Next.js | `app/layout.tsx` 或 `pages/_app.tsx` |
+| 其他 | 应用入口文件 |
+
+## 样式自定义
+
+组件样式使用 CSS 变量驱动，你可以通过覆盖变量来定制主题：
+
+```css
+:root {
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --radius-md: 12px;
+}
+```
+
+更多主题定制请参考[主题定制](/theme)章节。

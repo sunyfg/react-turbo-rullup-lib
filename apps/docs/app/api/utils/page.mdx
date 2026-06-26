@@ -1,0 +1,39 @@
+# 工具函数
+
+## classNames
+
+条件类名合并工具。
+
+```tsx
+import { classNames } from '@sunyfg/ui';
+
+classNames('btn', 'btn--primary', { 'btn--disabled': true });
+// => 'btn btn--primary btn--disabled'
+```
+
+## composeRefs
+
+合并多个 ref。
+
+```tsx
+import { composeRefs } from '@sunyfg/ui';
+
+const ref1 = useRef(null);
+const ref2 = useRef(null);
+
+<div ref={composeRefs(ref1, ref2)} />;
+```
+
+## mergeProps
+
+合并多个 props 对象，自动合并 `className` 和 `style`。
+
+```tsx
+import { mergeProps } from '@sunyfg/ui';
+
+const base = { className: 'btn', onClick: handleClick };
+const override = { className: 'btn--primary' };
+
+mergeProps(base, override);
+// => { className: 'btn btn--primary', onClick: handleClick }
+```

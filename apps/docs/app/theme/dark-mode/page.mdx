@@ -1,0 +1,37 @@
+# 暗黑模式
+
+## 启用方式
+
+通过 `prefers-color-scheme` 媒体查询自动适配：
+
+```css
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #60a5fa;
+    --color-primary-hover: #3b82f6;
+    --color-bg: #1f2937;
+    --color-text: #f3f4f6;
+    --color-border: #374151;
+  }
+}
+```
+
+## 暗色变量
+
+暗黑模式下覆盖的核心变量：
+
+```css
+[data-theme='dark'] {
+  --color-primary: #8b5cf6;
+  --color-primary-hover: #7c3aed;
+  --color-bg: #111827;
+  --color-bg-secondary: #1f2937;
+  --color-text: #f9fafb;
+  --color-text-secondary: #9ca3af;
+  --color-border: #374151;
+}
+```
+
+## 组件适配
+
+组件样式使用 CSS 变量，暗黑模式自动生效无需额外适配。

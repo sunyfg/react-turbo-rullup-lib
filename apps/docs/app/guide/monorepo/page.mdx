@@ -1,0 +1,29 @@
+# Monorepo 架构
+
+## 为什么选择 Monorepo
+
+- 统一的依赖管理
+- 共享的 TypeScript 配置
+- 跨包的重构和类型检查
+- 原子化的提交和 CI
+
+## pnpm workspace
+
+```yaml
+# pnpm-workspace.yaml
+packages:
+  - 'packages/*'
+  - 'apps/*'
+```
+
+## 依赖管理
+
+所有公共开发依赖安装在根目录：
+
+```bash
+# 加 -w 参数安装到根目录
+pnpm add -w -D typescript eslint
+
+# 添加到特定包
+pnpm --filter @sunyfg/ui add react
+```

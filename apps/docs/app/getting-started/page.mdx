@@ -1,0 +1,41 @@
+# 快速开始
+
+@sunyfg/ui 是一套基于 React 19 + TypeScript 的现代化组件库，支持多种主流构建工具。
+
+## 安装
+
+```bash
+pnpm add @sunyfg/ui
+# 或
+npm install @sunyfg/ui
+```
+
+## 快速使用
+
+```tsx
+import { Button, Card } from '@sunyfg/ui';
+import '@sunyfg/ui/styles.css';
+
+export default function App() {
+  return (
+    <Card title="欢迎">
+      <Button variant="primary">开始使用</Button>
+      <Button variant="outline">了解更多</Button>
+    </Card>
+  );
+}
+```
+
+## 特性
+
+- 🧩 **原子化组件** — 基础组件覆盖常见场景，开箱即用
+- 🎨 **主题定制** — CSS 变量驱动的主题系统
+- ⚡ **按需加载** — Tree-shakable 设计，只打包用到的组件
+- 📦 **ESM 输出** — 兼容 Vite、Next.js、Webpack 等构建工具
+- 🔧 **TypeScript** — 完备的类型推导，IDE 智能提示
+
+## 下一步
+
+- [安装指南](/getting-started/installation)
+- [组件总览](/components)
+- [主题定制](/theme)

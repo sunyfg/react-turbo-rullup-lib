@@ -1,0 +1,41 @@
+# Hooks
+
+## useTheme
+
+获取和切换主题。
+
+```tsx
+import { useTheme } from '@sunyfg/ui';
+
+function Component() {
+  const { theme, setTheme } = useTheme();
+  // theme: 'light' | 'dark'
+  return <button onClick={() => setTheme('dark')}>切换暗色</button>;
+}
+```
+
+## useConfig
+
+获取全局配置。
+
+```tsx
+import { useConfig } from '@sunyfg/ui';
+
+function Component() {
+  const config = useConfig();
+  // { theme, locale, componentSize }
+}
+```
+
+## useSize
+
+获取当前尺寸上下文。
+
+```tsx
+import { useSize } from '@sunyfg/ui';
+
+function Component() {
+  const size = useSize(); // 'sm' | 'md' | 'lg'
+  return <div className={`btn-${size}`}>内容</div>;
+}
+```

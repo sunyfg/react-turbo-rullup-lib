@@ -1,0 +1,28 @@
+# Tag 标签
+
+标签组件，用于标记和分类。
+
+## 使用
+
+```tsx
+import { Tag } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Tag>默认标签</Tag>
+<Tag color="blue">蓝色标签</Tag>
+<Tag color="green">绿色标签</Tag>
+<Tag color="red">红色标签</Tag>
+<Tag closable onClose={() => {}}>可关闭标签</Tag>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| color | `string` | — | 标签颜色 |
+| closable | `boolean` | `false` | 是否可关闭 |
+| onClose | `() => void` | — | 关闭回调 |
+| children | `ReactNode` | — | 标签内容 |

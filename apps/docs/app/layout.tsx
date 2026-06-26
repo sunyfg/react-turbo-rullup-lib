@@ -14,7 +14,12 @@ export default async function RootLayout({ children }) {
       </Head>
       <body>
         <Layout
-          navbar={<Navbar logo={<Logo />} />}
+          navbar={
+            <Navbar
+              logo={<Logo />}
+              projectLink="https://github.com/user/react-turbo-rollup-lib"
+            />
+          }
           pageMap={pageMap}
           docsRepositoryBase="https://github.com/user/react-turbo-rollup-lib/tree/main/apps/docs"
           editLink="在 GitHub 上编辑此页"

@@ -1,0 +1,26 @@
+# Switch 开关
+
+开关组件，用于切换状态。
+
+## 使用
+
+```tsx
+import { Switch } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Switch checked={checked} onChange={setChecked} />
+<Switch defaultChecked />
+<Switch disabled />
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| checked | `boolean` | `false` | 是否开启 |
+| onChange | `(checked: boolean) => void` | — | 变化回调 |
+| disabled | `boolean` | `false` | 是否禁用 |
+| defaultChecked | `boolean` | `false` | 默认是否开启 |

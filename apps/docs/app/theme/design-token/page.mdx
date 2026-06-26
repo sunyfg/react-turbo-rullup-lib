@@ -1,0 +1,37 @@
+# Design Token
+
+## 设计标记体系
+
+Design Token 是一套设计变量的规范化管理方案，包含色彩、字体、间距等基础标记。
+
+## Token 分类
+
+### 基础 Token
+
+```json
+{
+  "color": {
+    "primary": { "value": "#3b82f6" },
+    "primaryHover": { "value": "#2563eb" }
+  },
+  "radius": {
+    "md": { "value": "6px" }
+  }
+}
+```
+
+### 组件 Token
+
+```json
+{
+  "Button": {
+    "bgColor": { "value": "{color.primary}" },
+    "textColor": { "value": "#ffffff" },
+    "borderRadius": { "value": "{radius.md}" }
+  }
+}
+```
+
+## 生成 CSS 变量
+
+Design Token 最终编译为 CSS 变量供组件使用。

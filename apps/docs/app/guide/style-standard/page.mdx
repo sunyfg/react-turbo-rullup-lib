@@ -1,0 +1,32 @@
+# 样式开发规范
+
+## CSS 变量驱动
+
+组件样式使用 CSS 变量，支持全局主题定制：
+
+```css
+.btn {
+  --btn-bg: var(--color-primary);
+  --btn-color: white;
+  --btn-radius: var(--radius-md);
+
+  background: var(--btn-bg);
+  color: var(--btn-color);
+  border-radius: var(--btn-radius);
+}
+```
+
+## 命名规范
+
+使用 BEM 命名规范：
+
+```css
+.card { }
+.card__title { }
+.card__content { }
+.card--bordered { }
+```
+
+## 样式文件
+
+每个组件维护独立的样式文件，通过 PostCSS 合并输出。

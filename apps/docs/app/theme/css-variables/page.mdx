@@ -1,0 +1,43 @@
+# CSS 变量
+
+## 全局变量
+
+```css
+:root {
+  /* 主色 */
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-secondary: #6b7280;
+  --color-secondary-hover: #4b5563;
+  --color-outline: #d1d5db;
+  --color-outline-hover: #9ca3af;
+  --color-disabled: #e5e7eb;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* 字体 */
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-lg: 16px;
+
+  /* 间距 */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+}
+```
+
+## 自定义主题
+
+覆盖上述变量即可实现主题定制：
+
+```css
+:root {
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --radius-md: 12px;
+}
+```

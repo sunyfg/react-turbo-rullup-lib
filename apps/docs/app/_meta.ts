@@ -1,11 +1,9 @@
 export default {
   index: '首页',
-  installation: '安装说明',
-  'quick-start': '快速开始',
-  theme: '主题定制',
-  components: '组件 API',
-  'best-practices': '最佳实践',
+  'getting-started': '快速开始',
+  components: '组件',
+  guide: '指南',
+  theme: '主题',
+  api: 'API',
   changelog: '更新日志',
-  migration: '迁移指南',
-  faq: 'FAQ',
 };

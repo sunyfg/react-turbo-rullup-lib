@@ -1,0 +1,28 @@
+# Alert 警告提示
+
+警告提示组件，用于展示需要关注的信息。
+
+## 使用
+
+```tsx
+import { Alert } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Alert type="info" message="这是一条信息提示" />
+<Alert type="success" message="操作成功" />
+<Alert type="warning" message="请注意" />
+<Alert type="error" message="出错了" />
+<Alert type="info" message="标题" description="详细描述" closable />
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| type | `'info' \| 'success' \| 'warning' \| 'error'` | `'info'` | 提示类型 |
+| message | `string` | — | 提示内容 |
+| description | `string` | — | 详细描述 |
+| closable | `boolean` | `false` | 是否可关闭 |

@@ -1,0 +1,36 @@
+# ConfigProvider
+
+全局配置组件，提供组件库的配置上下文。
+
+## 使用
+
+```tsx
+import { ConfigProvider } from '@sunyfg/ui';
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| theme | `'light' \| 'dark'` | `'light'` | 主题模式 |
+| locale | `'zh-CN' \| 'en-US'` | `'zh-CN'` | 国际化语言 |
+| componentSize | `'sm' \| 'md' \| 'lg'` | `'md'` | 组件默认尺寸 |
+| children | `ReactNode` | — | 子应用 |
+
+## 示例
+
+```tsx
+<ConfigProvider theme="dark" componentSize="sm">
+  <App />
+</ConfigProvider>
+```
+
+## LocaleProvider
+
+```tsx
+import { LocaleProvider } from '@sunyfg/ui';
+
+<LocaleProvider locale="en-US">
+  <App />
+</LocaleProvider>
+```

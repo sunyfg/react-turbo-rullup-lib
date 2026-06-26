@@ -1,35 +1,60 @@
-# 组件 API
+# 组件总览
 
-## Button
+@sunyfg/ui 提供以下分类的组件：
 
-按钮组件，支持多种变体和尺寸。
+## 通用
 
-| 属性 | 类型 | 默认值 | 说明 |
-|---|---|---|---|
-| variant | `'primary' \| 'secondary' \| 'outline'` | `'primary'` | 按钮变体 |
-| size | `'sm' \| 'md' \| 'lg'` | `'md'` | 按钮尺寸 |
-| disabled | `boolean` | `false` | 是否禁用 |
-| className | `string` | — | 自定义类名 |
-| children | `ReactNode` | — | 按钮内容 |
+基础通用组件，包括按钮、图标、排版等。
 
-```tsx
-<Button variant="primary" size="md">
-  点击
-</Button>
-```
+- [Button 按钮](/components/general/button)
+- [Icon 图标](/components/general/icon)
+- [Typography 排版](/components/general/typography)
 
-## Card
+## 布局
 
-卡片组件，用于展示内容区块。
+用于页面布局的组件。
 
-| 属性 | 类型 | 默认值 | 说明 |
-|---|---|---|---|
-| title | `string` | — | 卡片标题 |
-| className | `string` | — | 自定义类名 |
-| children | `ReactNode` | — | 卡片内容 |
+- [Space 间距](/components/layout/space)
+- [Grid 栅格](/components/layout/grid)
+- [Layout 布局](/components/layout/layout)
 
-```tsx
-<Card title="示例卡片">
-  <p>卡片内容</p>
-</Card>
-```
+## 数据录入
+
+表单输入类组件。
+
+- [Input 输入框](/components/data-entry/input)
+- [Select 选择器](/components/data-entry/select)
+- [Checkbox 复选框](/components/data-entry/checkbox)
+- [Radio 单选框](/components/data-entry/radio)
+- [Switch 开关](/components/data-entry/switch)
+- [Form 表单](/components/data-entry/form)
+
+## 数据展示
+
+数据展示类组件。
+
+- [Table 表格](/components/data-display/table)
+- [Card 卡片](/components/data-display/card)
+- [Tag 标签](/components/data-display/tag)
+- [Badge 徽标](/components/data-display/badge)
+- [Tooltip 文字提示](/components/data-display/tooltip)
+
+## 反馈
+
+用户交互反馈组件。
+
+- [Modal 弹窗](/components/feedback/modal)
+- [Drawer 抽屉](/components/feedback/drawer)
+- [Message 全局提示](/components/feedback/message)
+- [Notification 通知提醒](/components/feedback/notification)
+- [Alert 警告提示](/components/feedback/alert)
+- [Spin 加载中](/components/feedback/spin)
+
+## 业务组件
+
+业务场景组件。
+
+- [SearchForm 查询表单](/components/business/search-form)
+- [ProTable 高级表格](/components/business/pro-table)
+- [PageContainer 页面容器](/components/business/page-container)
+- [PermissionButton 权限按钮](/components/business/permission-button)

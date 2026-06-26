@@ -1,0 +1,28 @@
+# Grid 栅格
+
+栅格组件，基于 CSS Grid 的响应式布局系统。
+
+## 使用
+
+```tsx
+import { Grid } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Grid columns={3} gap="md">
+  <div>列 1</div>
+  <div>列 2</div>
+  <div>列 3</div>
+</Grid>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| columns | `number` | `1` | 列数 |
+| gap | `'sm' \| 'md' \| 'lg'` | `'md'` | 间距 |
+| responsive | `boolean` | `true` | 是否响应式 |
+| className | `string` | — | 自定义类名 |

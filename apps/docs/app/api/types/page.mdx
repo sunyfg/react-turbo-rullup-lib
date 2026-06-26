@@ -1,0 +1,33 @@
+# 类型定义
+
+## CommonProps
+
+通用组件属性。
+
+```tsx
+interface CommonProps {
+  className?: string;
+  style?: React.CSSProperties;
+  children?: React.ReactNode;
+}
+```
+
+## ThemeConfig
+
+主题配置类型。
+
+```tsx
+interface ThemeConfig {
+  primaryColor?: string;
+  borderRadius?: number;
+  darkMode?: boolean;
+}
+```
+
+## ComponentSize
+
+组件尺寸类型。
+
+```tsx
+type ComponentSize = 'sm' | 'md' | 'lg';
+```

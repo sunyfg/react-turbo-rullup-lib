@@ -1,0 +1,27 @@
+# Layout 布局
+
+布局组件，用于页面的整体结构搭建。
+
+## 使用
+
+```tsx
+import { Layout } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Layout>
+  <Layout.Header>顶部导航</Layout.Header>
+  <Layout.Sider>侧边栏</Layout.Sider>
+  <Layout.Content>主内容区</Layout.Content>
+  <Layout.Footer>底部版权</Layout.Footer>
+</Layout>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| className | `string` | — | 自定义类名 |
+| children | `ReactNode` | — | 内容 |

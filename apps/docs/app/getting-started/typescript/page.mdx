@@ -1,0 +1,44 @@
+# 在 TypeScript 中使用
+
+## 类型支持
+
+@sunyfg/ui 使用 TypeScript 编写，提供完备的类型定义。
+
+## 引入类型
+
+```tsx
+import type { ButtonProps, CardProps } from '@sunyfg/ui';
+```
+
+## tsconfig 配置
+
+推荐使用 `bundler` 模块解析策略：
+
+```json
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true
+  }
+}
+```
+
+## 类型示例
+
+```tsx
+function App() {
+  const handleClick: ButtonProps['onClick'] = (e) => {
+    console.log('clicked', e);
+  };
+
+  return (
+    <Button variant="primary" onClick={handleClick}>
+      点击
+    </Button>
+  );
+}
+```

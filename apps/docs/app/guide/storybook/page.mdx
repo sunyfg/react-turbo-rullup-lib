@@ -1,0 +1,46 @@
+# Storybook 使用
+
+## 启动
+
+```bash
+pnpm --filter storybook dev
+```
+
+## 编写 Stories
+
+```tsx
+// Button.stories.tsx
+import type { Meta, StoryObj } from '@storybook/react';
+import { Button } from '@sunyfg/ui';
+
+const meta = {
+  title: '通用/Button',
+  component: Button,
+  argTypes: {
+    variant: { control: 'select', options: ['primary', 'secondary', 'outline'] },
+    size: { control: 'select', options: ['sm', 'md', 'lg'] },
+  },
+} satisfies Meta<typeof Button>;
+
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Primary: Story = {
+  args: {
+    variant: 'primary',
+    children: '主要按钮',
+  },
+};
+```
+
+## 源码别名
+
+Storybook 配置了 `@sunyfg/ui` 别名指向源码目录，支持 HMR：
+
+```ts
+// .storybook/main.ts
+viteFinal(config) {
+  config.resolve.alias['@sunyfg/ui'] = resolve(__dirname, '../../packages/ui/src');
+  return config;
+}
+```

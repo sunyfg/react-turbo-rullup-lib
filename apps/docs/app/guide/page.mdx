@@ -1,0 +1,29 @@
+# 项目架构
+
+## 目录结构
+
+```
+react-turbo-rollup-lib/
+├── packages/
+│   ├── ui/          # 组件库
+│   └── tsconfig/     # 共享 TS 配置
+├── apps/
+│   ├── playground/   # Vite 调试
+│   ├── storybook/    # Storybook 预览
+│   └── docs/         # Nextra 文档
+├── package.json      # 根配置
+├── turbo.json        # Turbo 编排
+├── pnpm-workspace.yaml
+└── .npmrc
+```
+
+## 技术栈
+
+| 层 | 技术 |
+|---|---|
+| 框架 | React 19 + TypeScript |
+| 构建 | Rollup (ESM) |
+| 文档 | Nextra 4 |
+| 预览 | Storybook 8 |
+| 包管理 | pnpm workspace |
+| 编排 | Turbo |

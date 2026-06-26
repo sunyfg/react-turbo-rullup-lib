@@ -1,0 +1,50 @@
+# Rollup 打包
+
+## 构建配置
+
+Rollup 用于打包组件库，输出 ESM 格式。
+
+```js
+// rollup.config.mjs
+import { defineConfig } from 'rollup';
+import resolve from '@rollup/plugin-node-resolve';
+import esbuild from 'rollup-plugin-esbuild';
+import postcss from 'rollup-plugin-postcss';
+
+export default defineConfig({
+  input: 'src/index.ts',
+  output: {
+    dir: 'dist',
+    format: 'esm',
+    preserveModules: true,
+  },
+  plugins: [
+    resolve(),
+    esbuild({
+      tsconfig: 'tsconfig.build.json',
+    }),
+    postcss({
+      modules: false,
+      extract: 'index.css',
+    }),
+  ],
+  external: ['react', 'react-dom'],
+});
+```
+
+## 输出
+
+构建后的产物：
+
+```
+dist/
+├── index.js      # ESM 入口
+├── index.css     # 样式文件
+├── index.d.ts    # 类型定义
+├── Button/
+│   ├── index.js
+│   └── index.d.ts
+└── Card/
+    ├── index.js
+    └── index.d.ts
+```

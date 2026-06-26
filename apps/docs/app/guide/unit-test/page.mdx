@@ -1,0 +1,34 @@
+# 单元测试
+
+## 测试工具
+
+使用 Vitest + React Testing Library 进行单元测试。
+
+## 配置
+
+```ts
+// vitest.config.ts
+import { defineConfig } from 'vitest/config';
+
+export default defineConfig({
+  test: {
+    environment: 'jsdom',
+    globals: true,
+    setupFiles: ['./test-setup.ts'],
+  },
+});
+```
+
+## 示例
+
+```tsx
+import { render, screen } from '@testing-library/react';
+import { Button } from './index';
+
+describe('Button', () => {
+  it('renders with text', () => {
+    render(<Button>点击</Button>);
+    expect(screen.getByText('点击')).toBeDefined();
+  });
+});
+```

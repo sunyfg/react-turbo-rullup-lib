@@ -1,0 +1,32 @@
+# TypeScript 配置
+
+## 共享配置
+
+`packages/tsconfig` 提供共享的 TypeScript 配置：
+
+```json
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true
+  }
+}
+```
+
+## 引用方式
+
+```json
+// packages/ui/tsconfig.json
+{
+  "extends": "@sunyfg/tsconfig/react",
+  "compilerOptions": {
+    "outDir": "./dist"
+  }
+}
+```

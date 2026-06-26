@@ -1,0 +1,30 @@
+# PermissionButton 权限按钮
+
+权限按钮组件，根据权限配置控制按钮的显示。
+
+## 使用
+
+```tsx
+import { PermissionButton } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<PermissionButton code="user:create" type="primary">
+  新建用户
+</PermissionButton>
+
+<PermissionButton code="user:export">
+  导出数据
+</PermissionButton>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| code | `string` | — | 权限码 |
+| children | `ReactNode` | — | 按钮内容 |
+
+继承 Button 组件的所有属性。无权限时自动隐藏或禁用。

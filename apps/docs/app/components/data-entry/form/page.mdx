@@ -1,0 +1,30 @@
+# Form 表单
+
+表单组件，用于数据收集和验证。
+
+## 使用
+
+```tsx
+import { Form } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Form onSubmit={handleSubmit}>
+  <Form.Item label="用户名" name="username" rules={[{ required: true }]}>
+    <Input />
+  </Form.Item>
+  <Form.Item label="密码" name="password" rules={[{ required: true }]}>
+    <Input type="password" />
+  </Form.Item>
+  <Button type="submit">提交</Button>
+</Form>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| onSubmit | `(values: Record<string, any>) => void` | — | 提交回调 |
+| children | `ReactNode` | — | 表单项 |

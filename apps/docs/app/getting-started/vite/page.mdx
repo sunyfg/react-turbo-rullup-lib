@@ -1,0 +1,55 @@
+# 在 Vite 中使用
+
+## 安装
+
+```bash
+pnpm add @sunyfg/ui
+```
+
+## 配置 Vite
+
+```ts
+// vite.config.ts
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+});
+```
+
+## 使用组件
+
+```tsx
+// src/App.tsx
+import { Button, Card } from '@sunyfg/ui';
+import '@sunyfg/ui/styles.css';
+
+function App() {
+  return (
+    <Card title="Hello Vite">
+      <Button variant="primary">点击</Button>
+    </Card>
+  );
+}
+
+export default App;
+```
+
+## HMR 开发（Monorepo）
+
+在 monorepo 中开发时，可将 `@sunyfg/ui` alias 到源码目录以获得 HMR 支持：
+
+```ts
+// vite.config.ts
+import { resolve } from 'path';
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+  resolve: {
+    alias: {
+      '@sunyfg/ui': resolve(__dirname, 'packages/ui/src'),
+    },
+  },
+});
+```

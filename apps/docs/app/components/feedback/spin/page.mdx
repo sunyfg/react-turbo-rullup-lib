@@ -1,0 +1,33 @@
+# Spin 加载中
+
+加载中组件，用于显示加载状态。
+
+## 使用
+
+```tsx
+import { Spin } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Spin />
+<Spin size="lg" />
+
+<Spin spinning={loading}>
+  <div>被包裹的内容</div>
+</Spin>
+
+<Spin tip="加载中...">
+  <Card title="数据卡片">数据内容</Card>
+</Spin>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| spinning | `boolean` | `true` | 是否加载中 |
+| size | `'sm' \| 'md' \| 'lg'` | `'md'` | 尺寸 |
+| tip | `string` | — | 加载提示文字 |
+| children | `ReactNode` | — | 被包裹的元素 |

@@ -1,0 +1,26 @@
+# Checkbox 复选框
+
+复选框组件，用于多选。
+
+## 使用
+
+```tsx
+import { Checkbox } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Checkbox>选项 1</Checkbox>
+<Checkbox checked>已选中</Checkbox>
+<Checkbox disabled>禁用</Checkbox>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| checked | `boolean` | `false` | 是否选中 |
+| onChange | `(checked: boolean) => void` | — | 变化回调 |
+| disabled | `boolean` | `false` | 是否禁用 |
+| children | `ReactNode` | — | 标签内容 |

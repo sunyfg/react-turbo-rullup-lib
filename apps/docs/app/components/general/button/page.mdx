@@ -1,0 +1,43 @@
+# Button 按钮
+
+按钮组件，支持多种变体和尺寸。
+
+## 使用
+
+```tsx
+import { Button } from '@sunyfg/ui';
+```
+
+## 变体
+
+| 变体 | 说明 |
+|------|------|
+| `primary` | 主要按钮，强调操作 |
+| `secondary` | 次要按钮 |
+| `outline` | 线框按钮 |
+
+## 示例
+
+```tsx
+<Button variant="primary">主要按钮</Button>
+<Button variant="secondary">次要按钮</Button>
+<Button variant="outline">线框按钮</Button>
+```
+
+## 尺寸
+
+```tsx
+<Button size="sm">小按钮</Button>
+<Button size="md">中按钮</Button>
+<Button size="lg">大按钮</Button>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| variant | `'primary' \| 'secondary' \| 'outline'` | `'primary'` | 按钮变体 |
+| size | `'sm' \| 'md' \| 'lg'` | `'md'` | 按钮尺寸 |
+| disabled | `boolean` | `false` | 是否禁用 |
+| className | `string` | — | 自定义类名 |
+| children | `ReactNode` | — | 按钮内容 |

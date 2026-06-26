@@ -1,0 +1,32 @@
+# Message 全局提示
+
+全局提示组件，用于显示操作反馈信息。
+
+## 使用
+
+```tsx
+import { message } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+message.success('操作成功');
+message.error('操作失败');
+message.warning('警告信息');
+message.info('提示信息');
+```
+
+## API
+
+| 方法 | 说明 |
+|------|------|
+| `message.success(content)` | 成功提示 |
+| `message.error(content)` | 错误提示 |
+| `message.warning(content)` | 警告提示 |
+| `message.info(content)` | 信息提示 |
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| content | `string` | — | 提示内容 |
+| duration | `number` | `3` | 自动关闭时长（秒） |

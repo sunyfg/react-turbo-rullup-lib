@@ -1,0 +1,27 @@
+# Typography 排版
+
+排版组件，用于统一的文字样式管理。
+
+## 使用
+
+```tsx
+import { Typography } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Typography variant="h1">标题 1</Typography>
+<Typography variant="h2">标题 2</Typography>
+<Typography variant="h3">标题 3</Typography>
+<Typography variant="body">正文内容</Typography>
+<Typography variant="small">小字</Typography>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| variant | `'h1' \| 'h2' \| 'h3' \| 'body' \| 'small'` | `'body'` | 文本变体 |
+| className | `string` | — | 自定义类名 |
+| children | `ReactNode` | — | 内容 |

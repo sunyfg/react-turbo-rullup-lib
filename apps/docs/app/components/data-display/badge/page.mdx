@@ -1,0 +1,34 @@
+# Badge 徽标
+
+徽标组件，用于显示未读数量或状态标记。
+
+## 使用
+
+```tsx
+import { Badge } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Badge count={5}>
+  <Icon name="notification" />
+</Badge>
+
+<Badge dot>
+  <span>消息</span>
+</Badge>
+
+<Badge count={99} overflowCount={99}>
+  <Icon name="bell" />
+</Badge>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| count | `number` | — | 显示的数字 |
+| overflowCount | `number` | `99` | 封顶数值 |
+| dot | `boolean` | `false` | 是否显示为小点 |
+| children | `ReactNode` | — | 被标记的元素 |

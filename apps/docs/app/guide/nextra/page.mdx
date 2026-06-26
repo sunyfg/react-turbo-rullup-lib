@@ -1,0 +1,43 @@
+# Nextra 文档维护
+
+## 启动
+
+```bash
+pnpm --filter docs dev
+```
+
+## 页面组织
+
+使用 Nextra 4 的页面文件约定：
+
+```
+app/docs/
+├── _meta.ts             # 导航配置
+├── page.mdx             # 首页
+├── getting-started/
+│   ├── page.mdx         # 快速开始介绍
+│   ├── _meta.ts         # 子导航
+│   ├── installation/
+│   │   └── page.mdx
+│   └── ...
+└── components/
+    ├── _meta.ts
+    └── ...
+```
+
+## _meta.ts 格式
+
+```ts
+export default {
+  'getting-started': '快速开始',
+  components: '组件',
+  guide: '指南',
+};
+```
+
+## 支持的特性
+
+- MDX 组件
+- 代码高亮
+- 页面搜索
+- 明暗主题

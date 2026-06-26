@@ -1,0 +1,32 @@
+# Radio 单选框
+
+单选框组件，用于单选。
+
+## 使用
+
+```tsx
+import { Radio } from '@sunyfg/ui';
+```
+
+## 示例
+
+```tsx
+<Radio value="a">选项 A</Radio>
+<Radio value="b">选项 B</Radio>
+
+{/* Radio.Group 分组 */}
+<Radio.Group value={value} onChange={setValue}>
+  <Radio value="1">选项 1</Radio>
+  <Radio value="2">选项 2</Radio>
+  <Radio value="3">选项 3</Radio>
+</Radio.Group>
+```
+
+## API
+
+| 属性 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| value | `string` | — | 当前值 |
+| onChange | `(value: string) => void` | — | 变化回调 |
+| disabled | `boolean` | `false` | 是否禁用 |
+| children | `ReactNode` | — | 标签内容 |

@@ -1,0 +1,40 @@
+# 自定义主题
+
+## 覆盖变量
+
+通过覆盖 CSS 变量来自定义主题：
+
+```css
+:root {
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --radius-md: 12px;
+  --font-size-base: 16px;
+}
+```
+
+## 部分覆盖
+
+只需要覆盖需要的变量，其余使用默认值：
+
+```css
+:root {
+  /* 只修改主色 */
+  --color-primary: #059669;
+  --color-primary-hover: #047857;
+}
+```
+
+## 品牌主题示例
+
+```css
+:root {
+  --color-primary: #e11d48;
+  --color-primary-hover: #be123c;
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --font-family: 'Inter', sans-serif;
+}
+```

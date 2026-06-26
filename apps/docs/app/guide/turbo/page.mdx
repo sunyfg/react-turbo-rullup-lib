@@ -1,0 +1,30 @@
+# turbo 构建
+
+## 配置
+
+```json
+{
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"]
+    },
+    "dev": {
+      "cache": false
+    }
+  }
+}
+```
+
+## 常用命令
+
+```bash
+# 构建所有包
+pnpm turbo build
+
+# 构建特定包
+pnpm turbo build --filter=@sunyfg/ui
+
+# 开发模式
+pnpm dev
+```
