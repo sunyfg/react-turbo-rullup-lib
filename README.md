@@ -22,7 +22,6 @@ react-turbo-rollup-lib/
 │   └── ui/          # @sunyfg/ui 组件库 — Rollup ESM 构建
 │   └── tsconfig/    # @sunyfg/tsconfig 共享 TypeScript 配置
 ├── apps/
-│   ├── playground/  # Vite 开发调试 (HMR)
 │   ├── storybook/   # Storybook 8 组件预览
 │   └── docs/        # Nextra 4 文档站点
 ├── pnpm-workspace.yaml
@@ -47,7 +46,6 @@ pnpm --filter @sunyfg/ui build
 
 | 应用 | 命令 | 端口 |
 |------|------|------|
-| Playground | `pnpm --filter playground dev` | 5173 |
 | Storybook | `pnpm --filter storybook dev` | 6006 |
 | Docs | `pnpm --filter docs dev` | 3000 |
 
@@ -76,7 +74,7 @@ import '@sunyfg/ui/styles.css';
 
 ### 开发模式 HMR
 
-Playground 和 Storybook 都将 `@sunyfg/ui` 源码目录（`packages/ui/src`）配置了别名，修改组件源码后自动热更新。
+Storybook 将 `@sunyfg/ui` 源码目录（`packages/ui/src`）配置了别名，修改组件源码后自动热更新。
 
 ## 构建
 
@@ -98,10 +96,6 @@ dist/
 ```
 
 ## 预览工具
-
-### Playground (Vite)
-
-轻量级开发调试环境，适合快速验证组件行为。
 
 ### Storybook
 
