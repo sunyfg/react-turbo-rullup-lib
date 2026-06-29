@@ -1,3 +1,6 @@
+import { Button } from '@sunyfg/ui';
+import { DemoBlock } from '../../../../components/DemoBlock';
+
 # Button 按钮
 
 按钮组件，支持多种变体和尺寸。
@@ -8,29 +11,55 @@
 import { Button } from '@sunyfg/ui';
 ```
 
-## 变体
+## 代码演示
 
-| 变体 | 说明 |
-|------|------|
-| `primary` | 主要按钮，强调操作 |
-| `secondary` | 次要按钮 |
-| `outline` | 线框按钮 |
+### 按钮类型
 
-## 示例
+按钮支持三种视觉变体：主要按钮、次要按钮、线框按钮。
 
-```tsx
-<Button variant="primary">主要按钮</Button>
+<DemoBlock code={`<Button variant="primary">主要按钮</Button>
 <Button variant="secondary">次要按钮</Button>
-<Button variant="outline">线框按钮</Button>
-```
+<Button variant="outline">线框按钮</Button>`}>
+  <Button variant="primary">主要按钮</Button>
+  <Button variant="secondary">次要按钮</Button>
+  <Button variant="outline">线框按钮</Button>
+</DemoBlock>
 
-## 尺寸
+### 按钮尺寸
 
-```tsx
-<Button size="sm">小按钮</Button>
-<Button size="md">中按钮</Button>
-<Button size="lg">大按钮</Button>
-```
+按钮支持三种尺寸：`sm`、`md`（默认）、`lg`。
+
+<DemoBlock code={`<Button size="sm" variant="primary">小按钮</Button>
+<Button size="md" variant="primary">中按钮</Button>
+<Button size="lg" variant="primary">大按钮</Button>`}>
+  <Button size="sm" variant="primary">小按钮</Button>
+  <Button size="md" variant="primary">中按钮</Button>
+  <Button size="lg" variant="primary">大按钮</Button>
+</DemoBlock>
+
+### 禁用状态
+
+添加 `disabled` 属性使按钮不可点击。
+
+<DemoBlock code={`<Button variant="primary" disabled>主要按钮</Button>
+<Button variant="secondary" disabled>次要按钮</Button>
+<Button variant="outline" disabled>线框按钮</Button>`}>
+  <Button variant="primary" disabled>主要按钮</Button>
+  <Button variant="secondary" disabled>次要按钮</Button>
+  <Button variant="outline" disabled>线框按钮</Button>
+</DemoBlock>
+
+### 组合使用
+
+不同变体和尺寸可以自由组合。
+
+<DemoBlock code={`<Button variant="primary" size="lg">主要大按钮</Button>
+<Button variant="secondary" size="md">次要中按钮</Button>
+<Button variant="outline" size="sm">线框小按钮</Button>`}>
+  <Button variant="primary" size="lg">主要大按钮</Button>
+  <Button variant="secondary" size="md">次要中按钮</Button>
+  <Button variant="outline" size="sm">线框小按钮</Button>
+</DemoBlock>
 
 ## API
 
@@ -41,3 +70,5 @@ import { Button } from '@sunyfg/ui';
 | disabled | `boolean` | `false` | 是否禁用 |
 | className | `string` | — | 自定义类名 |
 | children | `ReactNode` | — | 按钮内容 |
+
+继承原生 `button` 元素的其他属性。

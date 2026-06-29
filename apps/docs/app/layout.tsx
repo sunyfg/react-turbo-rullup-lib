@@ -2,7 +2,8 @@ import { Layout, Navbar } from 'nextra-theme-docs';
 import { Head } from 'nextra/components';
 import { getPageMap } from 'nextra/page-map';
 import { Logo } from '../components/Logo';
-import 'nextra-theme-docs/style.css';
+import '@sunyfg/ui/styles.css';
+import './globals.css';
 
 export default async function RootLayout({ children }) {
   const pageMap = await getPageMap();
