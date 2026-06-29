@@ -5,3 +5,4 @@ dist/
 .DS_Store
 .playwright-mcp
 AGENTS.md
+storybook-static

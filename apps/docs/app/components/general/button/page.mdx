@@ -1,4 +1,4 @@
-import { Button } from '@sunyfg/ui';
+import { Button, Space } from '@sunyfg/ui';
 import { DemoBlock } from '../../../../components/DemoBlock';
 
 # Button 按钮
@@ -17,48 +17,64 @@ import { Button } from '@sunyfg/ui';
 
 按钮支持三种视觉变体：主要按钮、次要按钮、线框按钮。
 
-<DemoBlock code={`<Button variant="primary">主要按钮</Button>
-<Button variant="secondary">次要按钮</Button>
-<Button variant="outline">线框按钮</Button>`}>
+<DemoBlock code={`<Space>
   <Button variant="primary">主要按钮</Button>
   <Button variant="secondary">次要按钮</Button>
   <Button variant="outline">线框按钮</Button>
+</Space>`}>
+  <Space>
+    <Button variant="primary">主要按钮</Button>
+    <Button variant="secondary">次要按钮</Button>
+    <Button variant="outline">线框按钮</Button>
+  </Space>
 </DemoBlock>
 
 ### 按钮尺寸
 
 按钮支持三种尺寸：`sm`、`md`（默认）、`lg`。
 
-<DemoBlock code={`<Button size="sm" variant="primary">小按钮</Button>
-<Button size="md" variant="primary">中按钮</Button>
-<Button size="lg" variant="primary">大按钮</Button>`}>
+<DemoBlock code={`<Space>
   <Button size="sm" variant="primary">小按钮</Button>
   <Button size="md" variant="primary">中按钮</Button>
   <Button size="lg" variant="primary">大按钮</Button>
+</Space>`}>
+  <Space>
+    <Button size="sm" variant="primary">小按钮</Button>
+    <Button size="md" variant="primary">中按钮</Button>
+    <Button size="lg" variant="primary">大按钮</Button>
+  </Space>
 </DemoBlock>
 
 ### 禁用状态
 
 添加 `disabled` 属性使按钮不可点击。
 
-<DemoBlock code={`<Button variant="primary" disabled>主要按钮</Button>
-<Button variant="secondary" disabled>次要按钮</Button>
-<Button variant="outline" disabled>线框按钮</Button>`}>
+<DemoBlock code={`<Space>
   <Button variant="primary" disabled>主要按钮</Button>
   <Button variant="secondary" disabled>次要按钮</Button>
   <Button variant="outline" disabled>线框按钮</Button>
+</Space>`}>
+  <Space>
+    <Button variant="primary" disabled>主要按钮</Button>
+    <Button variant="secondary" disabled>次要按钮</Button>
+    <Button variant="outline" disabled>线框按钮</Button>
+  </Space>
 </DemoBlock>
 
 ### 组合使用
 
 不同变体和尺寸可以自由组合。
 
-<DemoBlock code={`<Button variant="primary" size="lg">主要大按钮</Button>
-<Button variant="secondary" size="md">次要中按钮</Button>
-<Button variant="outline" size="sm">线框小按钮</Button>`}>
+<DemoBlock code={`<Space>
   <Button variant="primary" size="lg">主要大按钮</Button>
   <Button variant="secondary" size="md">次要中按钮</Button>
   <Button variant="outline" size="sm">线框小按钮</Button>
+</Space>`}>
+  <Space>
+    <Button variant="primary" size="lg">主要大按钮</Button>
+    <Button variant="secondary" size="md">次要中按钮</Button>
+    <Button variant="outline" size="sm">线框小按钮</Button>
+  </Space>
 </DemoBlock>
 
 ## API

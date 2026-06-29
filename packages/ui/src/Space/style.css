@@ -1,0 +1,40 @@
+.space {
+  display: flex;
+}
+
+.space--horizontal {
+  flex-direction: row;
+}
+
+.space--vertical {
+  flex-direction: column;
+}
+
+.space--wrap {
+  flex-wrap: wrap;
+}
+
+/* Gap sizes */
+.space--horizontal.space--sm {
+  gap: 8px;
+}
+
+.space--horizontal.space--md {
+  gap: 16px;
+}
+
+.space--horizontal.space--lg {
+  gap: 24px;
+}
+
+.space--vertical.space--sm {
+  gap: 8px;
+}
+
+.space--vertical.space--md {
+  gap: 16px;
+}
+
+.space--vertical.space--lg {
+  gap: 24px;
+}

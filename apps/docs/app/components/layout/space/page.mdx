@@ -1,3 +1,6 @@
+import { Space, Button } from '@sunyfg/ui';
+import { DemoBlock } from '../../../../components/DemoBlock';
+
 # Space 间距
 
 间距组件，用于控制子元素之间的间距。
@@ -8,15 +11,96 @@
 import { Space } from '@sunyfg/ui';
 ```
 
-## 示例
+## 代码演示
 
-```tsx
-<Space direction="horizontal" size="md">
-  <Button>按钮 1</Button>
-  <Button>按钮 2</Button>
-  <Button>按钮 3</Button>
+### 基础用法
+
+默认水平排列，子元素之间保持 16px 间距。
+
+<DemoBlock code={`<Space>
+  <Button variant="primary">按钮 1</Button>
+  <Button variant="secondary">按钮 2</Button>
+  <Button variant="outline">按钮 3</Button>
+</Space>`}>
+  <Space>
+    <Button variant="primary">按钮 1</Button>
+    <Button variant="secondary">按钮 2</Button>
+    <Button variant="outline">按钮 3</Button>
+  </Space>
+</DemoBlock>
+
+### 垂直排列
+
+通过 `direction="vertical"` 将子元素改为垂直排列。
+
+<DemoBlock code={`<Space direction="vertical">
+  <Button variant="primary">按钮 1</Button>
+  <Button variant="secondary">按钮 2</Button>
+  <Button variant="outline">按钮 3</Button>
+</Space>`}>
+  <Space direction="vertical">
+    <Button variant="primary">按钮 1</Button>
+    <Button variant="secondary">按钮 2</Button>
+    <Button variant="outline">按钮 3</Button>
+  </Space>
+</DemoBlock>
+
+### 间距大小
+
+通过 `size` 控制间距：`sm`（8px）、`md`（16px，默认）、`lg`（24px）。
+
+<DemoBlock code={`<Space size="sm">
+  <Button size="sm" variant="primary">小间距</Button>
+  <Button size="sm" variant="secondary">小间距</Button>
+  <Button size="sm" variant="outline">小间距</Button>
 </Space>
-```
+<Space size="lg" style={{ marginTop: 16 }}>
+  <Button variant="primary">大间距</Button>
+  <Button variant="secondary">大间距</Button>
+  <Button variant="outline">大间距</Button>
+</Space>`}>
+  <Space size="sm">
+    <Button size="sm" variant="primary">小间距</Button>
+    <Button size="sm" variant="secondary">小间距</Button>
+    <Button size="sm" variant="outline">小间距</Button>
+  </Space>
+  <div style={{ height: 16 }} />
+  <Space size="lg">
+    <Button variant="primary">大间距</Button>
+    <Button variant="secondary">大间距</Button>
+    <Button variant="outline">大间距</Button>
+  </Space>
+</DemoBlock>
+
+### 自动换行
+
+多个子元素超出容器宽度时自动换行（`wrap` 默认开启）。
+
+<DemoBlock code={`<Space wrap>
+  <Button variant="primary">按钮 1</Button>
+  <Button variant="secondary">按钮 2</Button>
+  <Button variant="outline">按钮 3</Button>
+  <Button variant="primary">按钮 4</Button>
+  <Button variant="secondary">按钮 5</Button>
+  <Button variant="outline">按钮 6</Button>
+  <Button variant="primary">按钮 7</Button>
+  <Button variant="secondary">按钮 8</Button>
+  <Button variant="outline">按钮 9</Button>
+</Space>`}>
+  <div style={{ maxWidth: 380, border: '1px dashed var(--nextra-border-color, #e5e7eb)', borderRadius: 6, padding: 12 }}>
+    <Space wrap>
+      <Button variant="primary">按钮 1</Button>
+      <Button variant="secondary">按钮 2</Button>
+      <Button variant="outline">按钮 3</Button>
+      <Button variant="primary">按钮 4</Button>
+      <Button variant="secondary">按钮 5</Button>
+      <Button variant="outline">按钮 6</Button>
+      <Button variant="primary">按钮 7</Button>
+      <Button variant="secondary">按钮 8</Button>
+      <Button variant="outline">按钮 9</Button>
+    </Space>
+  </div>
+</DemoBlock>
 
 ## API
 
